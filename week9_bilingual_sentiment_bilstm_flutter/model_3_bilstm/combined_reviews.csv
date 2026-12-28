@@ -1,0 +1,33 @@
+text,label,lang
+"This product is amazing and works really fast",positive,en
+"Worst experience ever, completely broken on arrival",negative,en
+"Average quality, nothing special to mention",neutral,en
+"Great customer support and smooth delivery",positive,en
+"Terrible battery life and poor build quality",negative,en
+"It is okay for the price",neutral,en
+"الخدمة ممتازة والمنتج يفوق التوقعات",positive,ar
+"سيء جداً ولا أنصح بشرائه نهائياً",negative,ar
+"التجربة متوسطة وعادية",neutral,ar
+"سريع جداً وسهل الاستخدام",positive,ar
+"تأخر التوصيل والرد بطيء جداً",negative,ar
+"المنتج مقبول مقارنة بالسعر",neutral,ar
+"الخدمة ما عليها كلام والسيارة نظيفة جداً",positive,ar
+"مش سيء بالمرة بالعكس ممتاز جداً",positive,ar
+"الطلب وصل بسرعة وال quality ممتازة صراحة",positive,ar
+"التطبيق smooth جداً وما يعلق أبد",positive,ar
+"ما توقعت يكون كذا حلو وعملي",positive,ar
+"الأسعار مناسبة والـ support متعاون كثير",positive,ar
+"أحلى تجربة حجز صراحة، كل شيء تمام",positive,ar
+"مش بطال أبداً، بالعكس شغل مرتب",positive,ar
+"الواجهة clean وسهلة وتريح المستخدم",positive,ar
+"مبسوط جداً من النتيجة، يستاهل كل ريال",positive,ar
+"مش حلو أبداً والخدمة زفت صراحة",negative,ar
+"السيارة مش نظيفة وفيها مشاكل كثيرة",negative,ar
+"التطبيق فيه bugs كثير ويقفل فجأة",negative,ar
+"ما أنصح أحد يجربه، تضييع وقت وفلوس",negative,ar
+"الرد بطيء جداً والـ support مش متجاوب",negative,ar
+"الوضع صراحة سيء والوعود كلها كلام",negative,ar
+"مش مريح بالمرة والأسعار مبالغ فيها",negative,ar
+"التجربة frustrating والنتيجة أقل من المتوقع",negative,ar
+"ما عجبني نهائياً والخدمة دون المستوى",negative,ar
+"السيستم slow جداً وقت الذروة",negative,ar

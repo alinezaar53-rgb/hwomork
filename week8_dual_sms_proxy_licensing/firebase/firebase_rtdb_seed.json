@@ -1,0 +1,53 @@
+{
+  "users": {
+    "ADMIN_UID_PLACEHOLDER": {
+      "email": "admin@ejary.local",
+      "role": "admin",
+      "createdAt": 1767225600000
+    }
+  },
+  "licenses": {
+    "LIC-EJARY-001": {
+      "key": "LIC-EJARY-001",
+      "plan": "pro",
+      "maxDevices": 2,
+      "active": true,
+      "assignedDeviceId": null,
+      "ownerUid": "ADMIN_UID_PLACEHOLDER",
+      "createdAt": 1767225600000
+    }
+  },
+  "devices": {
+    "DEV-GATEWAY-001": {
+      "deviceId": "DEV-GATEWAY-001",
+      "phoneNumber": "+967770000000",
+      "licenseKey": "LIC-EJARY-001",
+      "ownerUid": "ADMIN_UID_PLACEHOLDER",
+      "status": "approved",
+      "active": true,
+      "lastSeen": 1767225600000
+    }
+  },
+  "device_requests": {
+    "REQ-SAMPLE-001": {
+      "requestId": "REQ-SAMPLE-001",
+      "phoneNumber": "+967770000000",
+      "deviceId": "DEV-GATEWAY-002",
+      "channel": "whatsapp",
+      "status": "pending",
+      "createdAt": 1767225600000
+    }
+  },
+  "sms_queue": {
+    "MSG-SEED-001": {
+      "id": "MSG-SEED-001",
+      "gatewayDeviceId": "DEV-GATEWAY-001",
+      "gatewayPhone": "+967770000000",
+      "to": "+967771111111",
+      "body": "Test SMS from Ejary Dual Gateway",
+      "status": "queued",
+      "createdAt": 1767225600000,
+      "updatedAt": 1767225600000
+    }
+  }
+}

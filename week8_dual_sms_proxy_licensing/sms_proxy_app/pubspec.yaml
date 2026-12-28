@@ -1,0 +1,25 @@
+name: sms_proxy_app
+description: Android SMS Proxy Gateway with Firebase Auth, RTDB Transactions, MethodChannel SmsManager, and Background Service.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  firebase_core: ^3.8.0
+  firebase_auth: ^5.3.3
+  firebase_database: ^11.1.4
+  flutter_background_service: ^5.0.10
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

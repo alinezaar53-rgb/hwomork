@@ -1,0 +1,31 @@
+name: ejary_week7_offline_first
+description: Week 7 Offline-First Flutter app with Dual Local Storage (Drift & Hive), NetworkService, Sync Engine, and Dual Delete UI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  dio: ^5.7.0
+  get_storage: ^2.1.1
+  drift: ^2.36.0
+  drift_flutter: ^0.2.4
+  sqlite3_flutter_libs: ^0.5.0
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  hive_flutter: ^1.1.0
+  connectivity_plus: ^7.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  drift_dev: ^2.36.0
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
